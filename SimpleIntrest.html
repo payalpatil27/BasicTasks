@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label>Principal</label>
+    <input type="text" id="p">
+    <br><br>
+    <label>Rate of Interest</label>
+    <input type="text" id="r">
+    <br><br>
+    <label>Time</label>
+    <input type="text" id="t">
+    <br><br>
+    <button onclick="getValue2()">Calculate</button>
+    <p id="output"></p>
+
+
+    <br><br>
+
+    <script>
+        function getValue2() {
+
+            let p = parseInt(document.getElementById("p").value);
+            let r = Number(document.getElementById("r").value);
+            let t = Number(document.getElementById("t").value);
+
+            let SI = (p * r * t) / 100;
+            console.log(SI);
+            document.getElementById("output").innerHTML = 'Simple Intrest of ' + p + " at the rate of " + r + " for " + t + " years is :" + SI;
+
+        };
+    </script>
+</body>
+</html>

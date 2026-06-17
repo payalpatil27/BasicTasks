@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Total and Percentage</title>
+</head>
+<body>
+
+    <h2>Calculate Total and Percentage</h2>
+
+    <input type="number" id="sub1" ><br><br>
+    <input type="number" id="sub2" ><br><br>
+    <input type="number" id="sub3" ><br><br>
+
+    <button onclick="calculate()">Calculate</button>
+    <h3 id="result"></h3>
+
+    <script>
+        function calculate() {
+            let s1 = Number(document.getElementById("sub1").value);
+            let s2 = Number(document.getElementById("sub2").value);
+            let s3 = Number(document.getElementById("sub3").value);
+
+            let total = s1 + s2 + s3;
+            let percentage = (total / 300) * 100;
+
+            document.getElementById("result").innerHTML =
+                "Total = " + total + "<br>" +
+                "Percentage = " + percentage.toFixed(2) + "%";
+        }
+    </script>
+
+</body>
+</html>

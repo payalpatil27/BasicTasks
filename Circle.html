@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        
+<h1>Circle Area</h1>
+<input type="text" id="num1">
+<input type="text" id="num2">
+
+<button onclick="getValue2()">Area</button>
+
+<p id="output"></p>
+
+    <script>
+        
+         function getValue2() {
+
+            let num1 = parseInt(document.getElementById("num1").value);
+            let num2 = Number(document.getElementById("num1").value);
+
+            let Circle = 3.14 * num1 * num1;
+            console.log(Circle);
+    
+            document.getElementById("output").innerHTML = 'Circle of ' + num1 + " and " + num1 + " is :" + Circle;
+
+        };
+    </script>
+
+        
+</body>
+</html>
